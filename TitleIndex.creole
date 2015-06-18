@@ -2,7 +2,9 @@
 == Title Index
 
 * [[Home]]
+* [[PyZmq]]
 * [[RoadMap]]
+* [[TestExpert]]
 * [[TestedVersions]]
 * [[TitleIndex]]
 

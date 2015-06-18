@@ -1,8 +1,10 @@
 
 == Title Index
 
+* [[CompiledDllOTMql4Zmq]]
 * [[Home]]
 * [[PyZmq]]
+* [[PythonOTMql4Zmq]]
 * [[RoadMap]]
 * [[TestExpert]]
 * [[TestedVersions]]

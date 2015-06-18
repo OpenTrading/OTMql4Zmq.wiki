@@ -4,16 +4,19 @@ There are two test expert advisors:
 
 * one for the the compiled DLL OTMql4Zmq:
 [[MQL4/Experts/OTMql4/OTZmqCmdEA.mq4|https://github.com/OpenTrading/OTMql4Zmq/raw/master/MQL4/Experts/OTMql4/OTZmqCmdEA.mq4]]
-We are having problems with the receiving of messages with the compiled DLL:
-the messages get received, but shortly afterwards, Mt4 crashes.
+We are having **big** problems with the receiving of messages by Mt4 with the compiled
+DLL: the messages get received, but shortly afterwards, Mt4 crashes.
+We are having **big** problems with the receiving of messages from Mt4 with the
+compiled DLL: the messages are sometimes totally corrupt, with nulls in strings.
+We are often having problems with the first 16 bytes of a message published from Mt4
+that are sometimes (not always) garbled, including nulls. The rest of the message
+is fine. See:
+https://github.com/OpenTrading/OTMql4Zmq/issues/1 and [[CompiledDllOTMql4Zmq]].
+**In summary, the compiled DLL OTMql4Zmq is unusable for now**.
 
 * one for the Python [[PyZmq]]:
 [[MQL4/Experts/OTMql4/OTPyTestZmqEA.mq4|https://github.com/OpenTrading/OTMql4Zmq/raw/master/MQL4/Experts/OTMql4/OTPyTestZmqEA.mq4]]
-We are having problems with the receiving of messages with the Python [[PyZmq]]:
-the first 16 bytes of a message published from OTMql4Zmq are sometimes (not always)
-garbled, including nulls. The rest of the message is fine.
-The workaround it to pad the message with 16 bytes. See:
-https://github.com/OpenTrading/OTMql4Zmq/issues/1
+See [[PythonOTMql4Zmq]].
 
 === Troubleshooting
 

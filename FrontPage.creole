@@ -27,6 +27,11 @@ You may also want to look at our RabbitMQ solution,
 which is a pure Python solution using OTMql4Py and also works without issues:
 https://github.com/OpenTrading/OTMql4AMQP/
 
+You may want to also look at:
+https://github.com/OpenTrading/OpenTrader
+which provides a command-line interpreter to speak to the OTMql4AMQP
+enabled Metatrader.
+
 === Pre-Release
 
 **This is a work in progress - a developers' pre-release version.**
